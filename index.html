@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profissões do Futuro</title>
+    <link rel="stylesheet" href="./bootstrap.css">
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+    <main class="container container-form">
+
+        <h1 class="text-center text-light mb-3 mt-3">Profissões do Futuro</h1>
+
+        <form id="form-prof" name="form-prof" method="get" action=""></form>
+        <div class="row">
+            <select id="profissao" class="form-select">
+                <option value="0" disabled selected>Selecione a profissão...</option>
+                <option value="25">Engenheiro de Ética em IA</option>
+                <option value="20">Designer de Experiências Imersivas</option>
+                <option value="30">Terapeuta Digital</option>
+                <option value="25">Consultor de Transição Verde</option>
+                <option value="20">Especialista em Requalificação Profissional</option>
+                <option value="15">Curador de Dados e Conteúdo de IA</option>
+                <option value="20">Analista de Carbono e Sustentabilidade</option>
+                <option value="15">Arquiteto de Ambientes Virtuais</option>
+                <option value="25">Engenheiro de Biotecnologia Verde</option>
+                <option value="40">Especialista em Cibersegurança Quântica</option>
+            </select>
+
+            <section class="my-3 col-md-6">
+                <label for="ImpactoSocial" class="form-label">Impacto Social</label>
+                <input type="text" id="Impacto" class="form-control" required minlength="1" maxlength="4"
+                    placeholder="Digite Aqui..." min="0" max="100">
+            </section>
+
+            <section class="my-3 col-md-6">
+                <label class="form-label">Demanda Estimada</label>
+                <input type="text" id="demanda" class="form-control" required minlength="1" maxlength="4"
+                    placeholder="Digite Aqui..." min="0" max="100">
+            </section>
+
+            <section class="my-3 col-md-6">
+                <label class="form-label">Nível de Automação</label>
+                <input type="text" id="automacao" class="form-control" required minlength="1" maxlength="4"
+                    placeholder="Digite Aqui..." min="0" max="100">
+            </section>
+
+            <section class="my-3 col-md-6">
+                <button class="btn btn-outline-light w-100"> Salvar Dados</button>
+            </section>
+        </div>
+        </form>
+
+
+        <div class="table-responsive">
+
+            <table class="table text-center">
+
+                <thead> <!--cabeçalho-->
+                    <tr>
+                        <th>Impacto Social</th>
+                        <th>Demanda Estimada</th>
+                        <th>Nível de Automação</th>
+                        <th>Profissão</th>
+                        <th>Relevância</th>
+                    </tr>
+                </thead>
+
+                <tbody id="dados-notas"></tbody> <!--corpo-->
+            </table>
+        </div>
+    </main>
+
+    <section class="row row-cols-1 row-cols-md-2 row-cols-lg-3 my-4">
+        <div class="card my-3">
+            <img src="./images/J-hope Icon.jpg" class="card-img" alt="Danilo">
+            <div class="card-body text-center">
+                <p class="card-title"> Nome: Danilo Jung</p>
+                <p class="card-text">Cargo: Dançarino </p>
+                <p class="card-text">Formação: StreetDance</p>
+                <p class="card-text">Área de atuação: Dança</p>
+                <p class="card-text">Localização: Vila Mariana</p>
+                <p class="card-text">Biografia: Nascido em 1995
+                    em São Paulo capital, brigou
+                    com seus pais para seguir
+                    carreira naquilo que amava.</p>
+                <p class="card-text">Entre em contato via:
+                    Dani.dance@gmail.com</p>
+                <p class="card-text">Veja meu trabalho em:
+                    https://jungDance.com</p>
+                <a href="#" class="btn btn-outline-light w-100">Contacte-me Aqui</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
